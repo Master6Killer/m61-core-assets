@@ -1,0 +1,2 @@
+-- unused module
+print("legacy")

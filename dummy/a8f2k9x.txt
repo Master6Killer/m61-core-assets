@@ -1,0 +1,2 @@
+-- placeholder asset data
+return {version=1, checksum="x9k2m"}
